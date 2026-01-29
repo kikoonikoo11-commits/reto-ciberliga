@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Portal Seguro</title>
+
+<style>
+body {
+    font-family: Arial;
+    background: #111;
+    color: white;
+    text-align: center;
+    margin-top: 120px;
+}
+.box {
+    background: #1e1e1e;
+    padding: 25px;
+    border-radius: 10px;
+    width: 380px;
+    margin: auto;
+}
+input, button {
+    padding: 10px;
+    width: 90%;
+    margin-top: 10px;
+    border-radius: 5px;
+    border: none;
+}
+button {
+    background: #00ffcc;
+    font-weight: bold;
+}
+</style>
+</head>
+
+<body>
+<div class="box">
+    <h2>Zona restringida</h2>
+    <p>Acceso solo autorizado</p>
+    <input type="text" placeholder="Usuario">
+    <input type="password" placeholder="Contraseña">
+    <button onclick="login()">Entrar</button>
+    <p id="msg"></p>
+</div>
+
+<script>
+function login() {
+    document.getElementById("msg").innerText = "Acceso denegado.";
+}
+
+// Datos ocultos (no obvios)
+let data = "Q0lCRVJMSUdBe0ZMQV9FTl9DT0RJRk9fU0VHVVJPfQ==";
+
+// Función falsa para despistar
+function analyticsTracker() {
+    console.log("Tracking user activity...");
+}
+
+// El secreto NO se muestra en consola automáticamente
+</script>
+
+</body>
+</html>
